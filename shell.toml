@@ -1,0 +1,146 @@
+# Hana Nocturne — Ink / Silk / Blossom
+# Omarchy 4 shell surfaces; behavior and layout remain user-owned.
+
+[bar]
+background = "#0d0b10"
+background-alpha = 0.90
+text = "#e9e1e6"
+active = "#ebc889"
+scale-with-font = true
+size-horizontal = 29
+size-vertical = 31
+
+[hyprland]
+active-border = "#d75c7c #f1a8bf 55deg"
+active-border-foreground = "#f1a8bf #fff9fb 55deg"
+
+[controls]
+normal-color = "#e9e1e6"
+normal-fill-alpha = 0.025
+normal-border = "#b57faf"
+normal-border-width = 1
+normal-border-alpha = 0.36
+hover-cursor-color = "#fff9fb"
+hover-cursor-fill-alpha = 0.08
+hover-cursor-border = "#f1a8bf"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.72
+focus-color = "#fff9fb"
+focus-fill-alpha = 0.14
+focus-border = "hyprland.active-border"
+focus-border-width = 2
+focus-border-alpha = 1.0
+selected-color = "#fff9fb"
+selected-fill-alpha = 0.24
+selected-border = "#ebc889"
+selected-border-width = 1
+selected-border-alpha = 0.84
+pressed-fill-alpha = 0.28
+selection-fill-alpha = 0.40
+
+[spacing]
+scale = 1.02
+scale-with-font = true
+control-height = 30
+popup-row-height = 32
+panel-gap = 14
+panel-padding = 18
+popup-padding = 14
+
+[font]
+base-size = 12
+caption = 10
+body-small = 11
+body = 12
+subtitle = 13
+heading = 17
+
+[popups]
+background = "#181219"
+background-alpha = 0.93
+text = "#e9e1e6"
+border = "hyprland.active-border"
+border-alpha = 0.90
+border-width = 2
+
+[tooltip]
+background = "#181219"
+background-alpha = 0.98
+text = "#f6eef2"
+border = "#746a77"
+border-alpha = 0.86
+
+[notifications]
+background = "#181219"
+background-alpha = 0.95
+text = "#e9e1e6"
+border = "hyprland.active-border"
+border-alpha = 0.96
+border-width = 2
+countdown = "#ebc889"
+
+[launcher]
+background = "#181219"
+background-alpha = 0.92
+text = "#e9e1e6"
+border = "hyprland.active-border"
+border-alpha = 0.96
+border-width = 2
+scrim = "#0d0b10"
+scrim-alpha = 0.34
+selected-background = "#36202f"
+selected-background-alpha = 0.96
+selected-text = "#fff9fb"
+selected-border = "#ebc889"
+selected-border-alpha = 0.84
+selected-border-width = 1
+
+[menu]
+background = "#181219"
+background-alpha = 0.93
+text = "#e9e1e6"
+border = "hyprland.active-border"
+border-alpha = 0.96
+border-width = 2
+scrim = "#0d0b10"
+scrim-alpha = 0.34
+selected-background = "#36202f"
+selected-background-alpha = 0.96
+selected-text = "#fff9fb"
+selected-border = "#ebc889"
+selected-border-alpha = 0.84
+selected-border-width = 1
+
+[polkit]
+background = "#181219"
+background-alpha = 0.98
+text = "#e9e1e6"
+text-error = "#ec8580"
+border = "hyprland.active-border"
+border-error = "#ec8580"
+border-alpha = 1.0
+scrim = "#0d0b10"
+scrim-alpha = 0.42
+accent = "#d75c7c"
+
+[lock]
+background = "#181219"
+background-alpha = 0.92
+text = "#e9e1e6"
+placeholder = "#b2a7ae"
+text-error = "#ec8580"
+border = "#746a77"
+border-active = "hyprland.active-border"
+border-error = "#ec8580"
+border-alpha = 1.0
+selection = "#d75c7c"
+selection-alpha = 0.42
+
+[image-picker]
+scrim = "#0d0b10"
+scrim-alpha = 0.34
+text = "#e9e1e6"
+selected-border = "#ebc889"
+selected-border-alpha = 1.0
+unselected-border = "#746a77"
+unselected-border-alpha = 0.62

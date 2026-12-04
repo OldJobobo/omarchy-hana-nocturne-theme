@@ -1,0 +1,5 @@
+.work/
+frameshot.toml
+*.bak
+__pycache__/
+.DS_Store

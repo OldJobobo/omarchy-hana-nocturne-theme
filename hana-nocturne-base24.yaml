@@ -1,0 +1,36 @@
+system: "base24"
+name: "Hana Nocturne"
+slug: "hana-nocturne"
+author: "OldJobobo"
+variant: "dark"
+
+palette:
+  # --- obsidian lacquer & silk pearl neutral ramp ---
+  base00: "#0D0B10" # Ink Lacquer         - default background
+  base01: "#181219" # Mulberry Panel      - lighter background
+  base02: "#36202F" # Pressed Lacquer     - selection background
+  base03: "#746A77" # Plum Ash            - comments / muted
+  base04: "#B2A7AE" # Silk Mist           - dark foreground
+  base05: "#E9E1E6" # Warm Pearl          - default foreground
+  base06: "#F6EEF2" # Blossom Silk        - light foreground
+  base07: "#FFF9FB" # Rice Paper          - brightest foreground
+
+  # --- nocturnal botanical & kintsugi accents ---
+  base08: "#CF625F" # Carmine             - red / error
+  base09: "#D98262" # Persimmon Clay      - orange / constants
+  base0A: "#D6AB68" # Antique Gold        - yellow / classes / warning
+  base0B: "#8EA58B" # Tea Leaf            - green / strings / success
+  base0C: "#78A9A4" # Night Jade          - cyan / support
+  base0D: "#8596BF" # Dusk Blue           - blue / functions / info
+  base0E: "#B57FAF" # Wisteria            - magenta / keywords
+  base0F: "#A56C6A" # Smoked Cedar        - brown / deprecated
+
+  # --- base24 extension ---
+  base10: "#08070A" # Deep Urushi         - darker background
+  base11: "#040305" # Midnight Void       - darkest background
+  base12: "#EC8580" # Light Carmine       - bright red
+  base13: "#EBC889" # Kintsugi Gold       - bright yellow
+  base14: "#AEC2A7" # Young Matcha        - bright green
+  base15: "#9DCAC4" # Moonlit Celadon     - bright cyan
+  base16: "#ACB9DE" # Silver Dusk         - bright blue
+  base17: "#D6A3D0" # Pale Wisteria       - bright magenta
